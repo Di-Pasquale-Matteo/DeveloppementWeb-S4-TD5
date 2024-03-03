@@ -79,7 +79,24 @@ Pour accéder à la base de données, vous avez 2 choix :
 1. utiliser la table `rletud.cities` du serveur PostgreSQL de l'IUT. Vous avez
    l'accès en lecture sur cette table, il suffit que vous remplissiez votre
    login et mot de passe IUT dans `Conf.php` ;
-2. utiliser votre propre base de données, avec le fichier
+
+   *Note :* Si vous optez pour cette option sur vos machines personnelles, 
+   il faudra que votre installation de PHP gère le PostgreSQL. Voici les instructions pour *XAMPP* sur Linux :
+   1. Éditez le fichier de configuration *php.ini* dont la localisation se trouve en 
+   exécutant la commande suivante dans un script PHP via votre navigateur:
+      ```php
+      echo php_ini_loaded_file();
+      ```
+   2. Décommentez les lignes suivantes de *php.ini* : 
+      ```ini
+      extension=pgsql.so
+      extension=pdo_pgsql.so
+      ```
+   3. Redémarrez votre serveur Web : 
+      ```bash
+      /opt/lampp/lampp restart
+      ```
+2. utiliser votre propre base de données MySQL, en important la table avec le fichier
 [`cities.sql`](https://seafile.lirmm.fr/f/2f5336dac874454bbb31/?dl=1).
 
 

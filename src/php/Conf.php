@@ -2,6 +2,7 @@
 
 class Conf {
     private static $database = array(
+        // IP de PostgreSQL à l'IUT
         'hostname' => '162.38.222.151',
         'database' => 'iut',
         'login'    => '', // votre login IUT
