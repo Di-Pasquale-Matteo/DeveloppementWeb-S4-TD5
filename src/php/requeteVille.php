@@ -5,14 +5,14 @@ require_once('Model.php');
 // A COMPLETER
 
 // récupération du contenu du champ, passé en get
-// ...
+$ville = $_REQUEST['ville'];
 
 // lancement de la requête SQL avec selectByName et
 // récupération du résultat de la requête SQL
-// ...
+$villes = Model::selectByName($ville);
 
 // délai fictif
-// sleep(1);
+sleep(1);
 
 // affichage en format JSON du résultat précédent
-// ...
+echo json_encode($villes);

@@ -5,10 +5,10 @@ class Conf {
         // IP de PostgreSQL à l'IUT
         'hostname' => '162.38.222.151',
         'database' => 'iut',
-        'login'    => '', // votre login IUT
+        'login'    => 'dipasqualem', // votre login IUT
         // votre mdp PostgreSQL = mot de passe LDAP
         //                      = mot de passe sur les machines
-        'password' => '',
+        'password' => 'Bricole_48',
     );
 
     static public function getLogin() {
